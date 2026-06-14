@@ -59,7 +59,7 @@ To hide a element (column, div, a, etc.) on mobile and tablets you can add the c
 </p>
 
 <h3>Preview</h3>
-<p>To see the grid in action jump on over to the <a href="http://thisisdallas.github.com/Simple-Grid/" title="Simple Grid examples">Simple Grid example page</a>.</p>
+<p>To see the grid in action jump on over to the <a href="https://thisisdallas.github.io/Simple-Grid/" title="Simple Grid examples">Simple Grid example page</a>.</p>
 
 <h3>Copyright & License</h3>
 
